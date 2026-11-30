@@ -53,7 +53,7 @@ classifiers = [
 dependencies = [
   "click==8.5.0",
   "geojson==3.3.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "loguru==0.7.3",
   "pygeofilter==0.4.0",
   "pystac-ext-processing==1.2.0",
